@@ -1,0 +1,3 @@
+#alembic init alembic (pra iniciar)
+#alembic revision --autogenerate -m "Initial Migration" para Migrations
+#alembic upgrade head para aplicar a Migration
